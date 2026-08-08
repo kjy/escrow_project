@@ -1,0 +1,25 @@
+# Anchor / Solana
+.anchor/
+target/             # Rust build artifacts, including generated deploy keypairs
+test-ledger/        # Local Solana validator ledger
+
+# Rust
+**/*.rs.bk
+
+# Node / Yarn
+node_modules/
+.yarn/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log

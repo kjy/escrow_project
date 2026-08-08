@@ -1,0 +1,1 @@
+{"rustc":12275994350512301641,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[79267046858109197,"build_script_build",false,2836468589215874925]],"local":[{"RerunIfChanged":{"output":"sbpf-solana-solana/release/build/zerocopy-115e1d1970c02e32/output","paths":["build.rs","Cargo.toml"]}}],"rustflags":["-Zremap-cwd-prefix="],"config":0,"compile_kind":0}
